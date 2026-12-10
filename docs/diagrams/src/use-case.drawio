@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="uml" name="Page-1">
+    <mxGraphModel page="1" pageWidth="900" pageHeight="620" grid="1" gridSize="10" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="Система бронирования билетов кинотеатра" style="rounded=0;fillColor=none;strokeColor=#222222;verticalAlign=top;spacingTop=10;fontSize=19;fontStyle=1;pointerEvents=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="165" y="20" width="715" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="viewer" value="Зритель" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=16;html=1;" vertex="1" parent="1">
+          <mxGeometry x="49" y="268" width="50" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="schedule" value="Просмотреть расписание сеансов" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fillColor=#ffffff;strokeColor=#222222;html=1;" vertex="1" parent="1">
+          <mxGeometry x="215" y="92" width="278" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="a_schedule" value="" style="rounded=0;strokeColor=#222222;strokeWidth=1.45;fontSize=14;html=1;startArrow=none;startFill=0;endArrow=none;endFill=0;startSize=12;endSize=12;dashed=0;exitX=1.0;exitY=0.5056179775280899;entryX=0.0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="viewer" target="schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="book" value="Забронировать место" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fillColor=#ffffff;strokeColor=#222222;html=1;" vertex="1" parent="1">
+          <mxGeometry x="215" y="194" width="278" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="a_book" value="" style="rounded=0;strokeColor=#222222;strokeWidth=1.45;fontSize=14;html=1;startArrow=none;startFill=0;endArrow=none;endFill=0;startSize=12;endSize=12;dashed=0;exitX=1.0;exitY=0.5056179775280899;entryX=0.0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="viewer" target="book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ticket" value="Получить билет" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fillColor=#ffffff;strokeColor=#222222;html=1;" vertex="1" parent="1">
+          <mxGeometry x="215" y="296" width="278" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ticket" value="" style="rounded=0;strokeColor=#222222;strokeWidth=1.45;fontSize=14;html=1;startArrow=none;startFill=0;endArrow=none;endFill=0;startSize=12;endSize=12;dashed=0;exitX=1.0;exitY=0.5056179775280899;entryX=0.0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="viewer" target="ticket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="products" value="Добавить дополнительную продукцию" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fillColor=#ffffff;strokeColor=#222222;html=1;" vertex="1" parent="1">
+          <mxGeometry x="215" y="398" width="278" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="a_products" value="" style="rounded=0;strokeColor=#222222;strokeWidth=1.45;fontSize=14;html=1;startArrow=none;startFill=0;endArrow=none;endFill=0;startSize=12;endSize=12;dashed=0;exitX=1.0;exitY=0.5056179775280899;entryX=0.0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="viewer" target="products">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel" value="Отменить бронирование" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fillColor=#ffffff;strokeColor=#222222;html=1;" vertex="1" parent="1">
+          <mxGeometry x="215" y="500" width="278" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="a_cancel" value="" style="rounded=0;strokeColor=#222222;strokeWidth=1.45;fontSize=14;html=1;startArrow=none;startFill=0;endArrow=none;endFill=0;startSize=12;endSize=12;dashed=0;exitX=1.0;exitY=0.5056179775280899;entryX=0.0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="viewer" target="cancel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check" value="Проверить действительность бронирования" style="ellipse;whiteSpace=wrap;fontSize=15;fillColor=#ffffff;strokeColor=#222222;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="339" width="230" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_ticket" value="" style="rounded=0;strokeColor=#222222;strokeWidth=1.45;fontSize=14;html=1;startArrow=none;startFill=0;endArrow=open;endFill=0;startSize=12;endSize=12;dashed=1;exitX=1.0;exitY=0.5;entryX=0.05652173913043478;entryY=0.2682926829268293;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="ticket" target="check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_ticket_label" value="«include»" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=none;" vertex="1" connectable="0" parent="inc_ticket">
+          <mxGeometry x="-0.04771140418929398" y="0" relative="1" as="geometry">
+            <mxPoint x="2.339798293250624" y="-15.236617532971309" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc_products" value="" style="rounded=0;strokeColor=#222222;strokeWidth=1.45;fontSize=14;html=1;startArrow=none;startFill=0;endArrow=open;endFill=0;startSize=12;endSize=12;dashed=1;exitX=1.0;exitY=0.5;entryX=0.05652173913043478;entryY=0.7317073170731707;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="products" target="check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_products_label" value="«include»" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=none;" vertex="1" connectable="0" parent="inc_products">
+          <mxGeometry x="-0.08805275407292468" y="0" relative="1" as="geometry">
+            <mxPoint x="5.163692785104672" y="17.591155934833182" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
